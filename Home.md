@@ -8,4 +8,4 @@ Breakout session at TPAC2019
 
 * Discussion
 
-* <<Reference>> Draft charter
+* Draft charter
