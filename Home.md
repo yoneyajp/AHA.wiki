@@ -13,6 +13,7 @@ Agenda
 [slides](https://github.com/yoneyajp/AHA/blob/master/AHA-CG-Proposal.pptx)
 
 2.  SimChar
+[slides](https://github.com/yoneyajp/AHA/blob/master/20190918-W3C-mori.pdf)
 
 3.  Discussion
 [slides](https://github.com/yoneyajp/AHA/blob/master/AHA-CG-Proposal.pptx)
